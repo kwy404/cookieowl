@@ -104,7 +104,7 @@ a { color: inherit; }
 .icon-btn:hover { background: color-mix(in oklab, var(--amber) 18%, transparent); }
 .icon-btn .ic { width: 1.25rem; height: 1.25rem; }
 .theme-btn .ic { display: none; }
-.theme-btn[data-voodoo-theme-mode="system"] .ti-system, .theme-btn[data-voodoo-theme-mode="light"] .ti-light, .theme-btn[data-voodoo-theme-mode="dark"] .ti-dark, .theme-btn:not([data-voodoo-theme-mode]) .ti-system { display: block; }
+.theme-btn[data-voodoo-theme="light"] .ti-light, .theme-btn[data-voodoo-theme="dark"] .ti-dark, .theme-btn:not([data-voodoo-theme]) .ti-light { display: block; }
 .nav-btn { display: none; }
 @media (max-width: 960px) {
   .nav-btn { display: inline-grid; }
